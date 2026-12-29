@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_icon">40dp</dimen>
+    <dimen name="side">28dp</dimen>
+    <dimen name="hint_margin">56dp</dimen>
+</resources>

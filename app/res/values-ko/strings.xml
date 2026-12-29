@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_language">한국어</string>
+
+    <string name="title">태블릿을 다시 빠르게</string>
+    <string name="status_heavy">이 태블릿이 느린 이유는 Google Play 서비스 %1$s 버전이 Android 6에는 너무 무겁기 때문입니다. 다섯 단계를 거쳐 가벼운 버전으로 바꿉니다. 10분 정도 걸립니다.</string>
+    <string name="status_old">이 태블릿의 Google Play 서비스 %1$s 버전은 너무 오래되어 웹페이지가 늦게 열립니다. 아래 단계에서 알맞은 버전을 설치합니다.</string>
+    <string name="status_middle">아직 끝나지 않았습니다. 가벼운 버전을 설치할 때까지 웹페이지가 늦게 열리므로 다섯 단계를 모두 마쳐 주세요.</string>
+    <string name="status_store">Play 스토어가 켜져 있습니다. 무거운 Google Play 서비스를 다시 설치하므로 꺼야 합니다.</string>
+    <string name="status_restart">거의 끝났습니다. 태블릿을 다시 시작하기만 하면 됩니다.</string>
+    <string name="status_done">완료! 이 태블릿은 가벼운 Google Play 서비스 %1$s 버전을 사용합니다.</string>
+    <string name="status_date">태블릿의 날짜가 잘못되어 있습니다. 날짜가 맞아야 보안 웹사이트가 열립니다.</string>
+    <string name="status_unsuitable">아래 단계는 Android 6과 32비트 ARM 프로세서를 쓰는 태블릿 전용입니다. 이 기기는 Android %1$s(%2$s)이므로 아무것도 바꾸지 않습니다. 아래의 홈 화면은 사용할 수 있습니다.</string>
+
+    <string name="step_download">가벼운 버전 다운로드 (%1$dMB)</string>
+    <string name="step_remove">무거운 버전 제거</string>
+    <string name="step_store">Play 스토어 끄기</string>
+    <string name="step_install">가벼운 버전 설치</string>
+    <string name="step_restart">태블릿 다시 시작</string>
+
+    <string name="hint_download">아직 태블릿에서 바뀌는 것은 없습니다.</string>
+    <string name="hint_window">창이 자동으로 열립니다. %1$s</string>
+    <string name="hint_restart">전원 버튼을 길게 누른 다음 “다시 시작”을 누르세요.</string>
+    <string name="press">“%1$s” 버튼을 누르세요.</string>
+    <string name="press_disable">“%1$s” 버튼을 누르고 한 번 더 확인하세요.</string>
+    <string name="switch_on">“%1$s” 스위치를 켜고 확인하세요.</string>
+    <string name="press_install">“%1$s” 버튼을 누르세요. “%2$s” 버튼이 보이면 먼저 그것을 누르세요.</string>
+
+    <string name="start">시작</string>
+    <string name="go_on">계속</string>
+    <string name="again">다시 시도</string>
+    <string name="set_date">날짜 설정</string>
+    <string name="connect_wifi">Wi-Fi 연결</string>
+    <string name="cancel">취소</string>
+
+    <string name="downloading">다운로드 중: %1$d / %2$dMB</string>
+    <string name="waiting_online">인터넷에 연결되어 있지 않습니다. 다시 연결되면 다운로드가 자동으로 계속됩니다.</string>
+    <string name="unpacking">압축 푸는 중: %1$d%%</string>
+    <string name="preparing">설치를 준비하는 중…</string>
+    <string name="installing">설치하는 중입니다. 몇 분 걸리니 태블릿을 그대로 두세요.</string>
+    <string name="wait">잠시만 기다려 주세요…</string>
+
+    <string name="not_finished">이 단계가 아직 끝나지 않았습니다. “다시 시도”를 누르고, 열리는 창에서 확인해 주세요.</string>
+    <string name="error_space">저장 공간이 부족합니다. 300MB가 남을 때까지 동영상, 사진이나 앱을 지운 뒤 다시 시도하세요.</string>
+    <string name="error_download">다운로드가 중단되었습니다. Wi-Fi를 확인하고 다시 시도하세요. 이미 받은 부분은 남아 있습니다.</string>
+    <string name="error_damaged">받은 파일이 손상되어 삭제했습니다. 다시 시도하세요.</string>
+    <string name="error_install">설치되지 않았습니다(%1$s). 다시 시도하세요.</string>
+    <string name="cannot_open">열 수 없습니다</string>
+
+    <string name="before_title">시작하기 전에</string>
+    <string name="before_text">• Google Play 서비스를 2019년의 17.7.85 버전으로 바꿉니다. 파일은 Internet Archive에서 받아 검사하며, Google의 서명이 들어 있습니다.\n\n• Play 스토어를 끕니다. 켜 두면 무거운 버전이 다시 설치되기 때문입니다. 이후에는 Play 스토어에서 앱을 설치하거나 업데이트할 수 없습니다.\n\n• 태블릿이 Google 계정에서 로그아웃될 수 있습니다. 그러면 ‘내 기기 찾기’로 이 태블릿을 찾을 수 없습니다.\n\n• 오래된 소프트웨어에는 알려진 보안 약점이 있습니다. 이 태블릿은 동영상, 요리법, 검색에만 쓰고 은행 업무에는 쓰지 마세요.\n\n• 사진, 파일, 다른 앱은 그대로 남습니다. 나중에 이 화면 맨 아래에서 모두 되돌릴 수 있습니다.</string>
+
+    <string name="optional">선택 사항</string>
+    <string name="sites_title">더 많은 웹사이트 열기</string>
+    <string name="sites_text">Android 6은 많은 웹사이트의 인증서(Let’s Encrypt의 ISRG Root X1)를 몰라서 경고를 표시합니다. 이 인증서를 추가합니다. Android가 먼저 화면 잠금을 설정하라고 하며, 잠금은 나중에 해제해도 됩니다.</string>
+    <string name="sites_do">추가</string>
+    <string name="browser_title">새 버전의 브라우저</string>
+    <string name="browser_text">삼성 인터넷 %1$s 버전은 오래되었습니다. Galaxy Store에 이 태블릿용 17 버전이 있을 것입니다.</string>
+    <string name="browser_do">열기</string>
+    <string name="home_title">주방용 홈 화면</string>
+    <string name="home_text">시계와 검색창, YouTube와 인터넷을 여는 큰 버튼이 있습니다. 여기서 YouTube를 검색하면 YouTube 안에서 검색하는 것보다 빠릅니다.</string>
+    <string name="home_do">사용</string>
+    <string name="home_stop">중지</string>
+    <string name="home_hint">“%1$s” 항목을 선택하세요.</string>
+    <string name="undo_title">되돌리기</string>
+    <string name="undo_text">Play 스토어를 다시 켭니다. 그러면 최신 Google Play 서비스가 자동으로 설치되고 태블릿이 다시 느려집니다.</string>
+    <string name="undo_do">되돌리기</string>
+    <string name="about">버전 %1$s · github.com/ganbaaelmer/samsung-galaxy-tab-e-fix</string>
+
+    <string name="home_name">주방 태블릿</string>
+    <string name="search_hint">요리법, 동영상, 사이트 검색</string>
+    <string name="voice_search">음성 검색</string>
+    <string name="speech_language" translatable="false">ko-KR</string>
+    <string name="speech_prompt">말씀하세요</string>
+    <string name="clear">지우기</string>
+    <string name="youtube_search">YouTube 검색</string>
+    <string name="browser">인터넷</string>
+    <string name="google_search">Google 검색</string>
+    <string name="offline">인터넷 연결 없음. 여기를 눌러 Wi-Fi 연결</string>
+    <string name="slow">이 태블릿은 더 빨라질 수 있습니다. 여기를 누르세요</string>
+    <string name="all_apps">모든 앱</string>
+</resources>

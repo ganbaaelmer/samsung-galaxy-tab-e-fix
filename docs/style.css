@@ -1,0 +1,81 @@
+/* The colours are those of the app. */
+:root {
+  color-scheme: light;
+  --wall: #fff4de;
+  --card: #fff;
+  --edge: #e2be8b;
+  --pot: #c2452d;
+  --pot-edge: #93301d;
+  --text: #3b2a20;
+  --soft: #6d5441;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--wall);
+  color: var(--text);
+  font: 17px/1.6 "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
+}
+
+html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere; }
+
+header, main { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+
+header { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; padding-top: 18px; }
+
+.name { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: var(--pot); text-decoration: none; }
+
+nav { display: flex; gap: 16px; font-size: 16px; }
+nav span { font-weight: 700; }
+
+main { padding-bottom: 60px; }
+
+h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.2; font-weight: 800; margin: 34px 0 18px; text-wrap: balance; }
+h2 { font-size: 25px; line-height: 1.3; font-weight: 800; margin: 48px 0 14px; }
+
+a { color: var(--pot-edge); text-underline-offset: 3px; }
+a:hover { color: var(--pot); }
+a:focus-visible { outline: 3px solid var(--pot); outline-offset: 2px; border-radius: 4px; }
+
+code { font: 600 .95em Consolas, "Roboto Mono", Menlo, monospace; background: var(--card); border-radius: 6px; padding: 2px 6px; }
+
+.pictures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 26px 0; }
+.pictures img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--edge); }
+
+/* The steps of the installation look like those in the app. */
+ol { list-style: none; counter-reset: step; margin: 20px 0; padding: 0; background: var(--card); border-radius: 22px; box-shadow: 0 4px 0 var(--edge); }
+ol > li { counter-increment: step; position: relative; padding: 16px 22px 16px 70px; }
+ol > li + li { border-top: 1px solid #f5e6cb; }
+ol > li::before {
+  content: counter(step);
+  position: absolute; left: 20px; top: 15px;
+  width: 34px; height: 34px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--pot); color: #fff; font-weight: 700;
+}
+ol a { font-size: 1.15em; }
+
+ul { padding-left: 22px; }
+li + li { margin-top: 6px; }
+ol > li + li { margin-top: 0; }
+
+.table { overflow-x: auto; background: var(--card); border-radius: 22px; box-shadow: 0 4px 0 var(--edge); }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: 12px 20px; }
+td strong { white-space: nowrap; }
+th { color: var(--soft); font-weight: 600; font-size: 15px; }
+tbody tr { border-top: 1px solid #f5e6cb; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .pictures { grid-template-columns: repeat(4, 45%); overflow-x: auto; scroll-snap-type: x proximity; margin-right: -20px; padding: 0 20px 6px 0; }
+  .pictures img { scroll-snap-align: start; }
+  ol > li { padding: 14px 18px 14px 62px; }
+  ol > li::before { left: 16px; top: 12px; }
+  th, td { padding: 12px 14px; }
+  td:first-child { width: 58%; }
+}

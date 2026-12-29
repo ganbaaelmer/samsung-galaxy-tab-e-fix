@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="this_language">Монгол</string>
+
+    <string name="title">Таблетаа дахин хурдан болгоё</string>
+    <string name="status_heavy">Google Play services %1$s нь Android 6-д хэтэрхий хүнд тул энэ таблет удааширчээ. Таван алхмаар хөнгөн хувилбараар солино. 10 орчим минут болно.</string>
+    <string name="status_old">Энэ таблет дээрх Google Play services %1$s хэт хуучин тул вэб хуудас удаан нээгдэнэ. Доорх алхмууд тохирох хувилбарыг нь суулгана.</string>
+    <string name="status_middle">Хараахан дуусаагүй байна. Хөнгөн хувилбарыг суулгах хүртэл вэб хуудас удаан нээгдэх тул таван алхмыг бүгдийг нь хийгээрэй.</string>
+    <string name="status_store">Play Store асаалттай байна. Тэр хүнд Google Play services-ийг буцааж суулгах тул унтраах хэрэгтэй.</string>
+    <string name="status_restart">Бараг боллоо. Таблетаа дахин асаахад л хангалттай.</string>
+    <string name="status_done">Боллоо! Энэ таблет хөнгөн Google Play services %1$s-ийг ашиглаж байна.</string>
+    <string name="status_date">Таблетын огноо буруу байна. Огноо зөв болтол хамгаалалттай сайтууд нээгдэхгүй.</string>
+    <string name="status_unsuitable">Доорх алхмууд зөвхөн Android 6, 32 битийн ARM процессортой таблетад зориулагдсан. Энэ төхөөрөмж Android %1$s (%2$s) тул юу ч өөрчлөхгүй. Доорх нүүр дэлгэцийг ашиглаж болно.</string>
+
+    <string name="step_download">Хөнгөн хувилбарыг татах (%1$d МБ)</string>
+    <string name="step_remove">Хүнд хувилбарыг арилгах</string>
+    <string name="step_store">Play Store-г унтраах</string>
+    <string name="step_install">Хөнгөн хувилбарыг суулгах</string>
+    <string name="step_restart">Таблетаа дахин асаах</string>
+
+    <string name="hint_download">Энэ алхамд таблетад юу ч өөрчлөгдөхгүй.</string>
+    <string name="hint_window">Цонх өөрөө нээгдэнэ. %1$s</string>
+    <string name="hint_restart">Асаах товчийг удаан дараад “Restart” гэснийг дарна уу.</string>
+    <string name="press">“%1$s” гэснийг дарна уу.</string>
+    <string name="press_disable">“%1$s” гэснийг дараад, дахин нэг баталгаажуулна уу.</string>
+    <string name="switch_on">“%1$s” гэснийг асаагаад баталгаажуулна уу.</string>
+    <string name="press_install">“%1$s” гэснийг дарна уу. “%2$s” гэж байвал эхлээд түүнийг дарна.</string>
+
+    <string name="start">Эхлэх</string>
+    <string name="go_on">Үргэлжлүүлэх</string>
+    <string name="again">Дахин оролдох</string>
+    <string name="set_date">Огноогоо тохируулах</string>
+    <string name="connect_wifi">Wi-Fi холбох</string>
+    <string name="cancel">Болих</string>
+
+    <string name="downloading">Татаж байна: %1$d / %2$d МБ</string>
+    <string name="waiting_online">Интернэт алга. Холбогдмогц таталт өөрөө үргэлжилнэ.</string>
+    <string name="unpacking">Задалж байна: %1$d %%</string>
+    <string name="preparing">Суулгахад бэлдэж байна…</string>
+    <string name="installing">Суулгаж байна. Хэдэн минут болох тул таблетдаа бүү хүрээрэй.</string>
+    <string name="wait">Түр хүлээнэ үү…</string>
+
+    <string name="not_finished">Энэ алхам дуусаагүй байна. “Дахин оролдох” гэснийг дараад, нээгдэх цонхонд нь баталгаажуулна уу.</string>
+    <string name="error_space">Чөлөөт зай хүрэлцэхгүй байна. 300 МБ сул болтол бичлэг, зураг, апп устгаад дахин оролдоно уу.</string>
+    <string name="error_download">Таталт тасарлаа. Wi-Fi-гаа шалгаад дахин оролдоно уу. Татсан хэсэг нь хадгалагдсан.</string>
+    <string name="error_damaged">Татсан файл гэмтсэн байсан тул устгалаа. Дахин оролдоно уу.</string>
+    <string name="error_install">Android суулгасангүй (%1$s). Дахин оролдоно уу.</string>
+    <string name="cannot_open">Нээж чадсангүй</string>
+
+    <string name="before_title">Эхлэхийн өмнө</string>
+    <string name="before_text">• Google Play services-ийг 2019 оны 17.7.85 хувилбараар солино. Файлыг Internet Archive-аас татаж шалгадаг бөгөөд Google-ийн өөрийнх нь гарын үсэгтэй.\n\n• Play Store-г унтраана, эс бөгөөс хүнд хувилбарыг буцааж суулгана. Үүнээс хойш Play Store-оос апп суулгах, шинэчлэх боломжгүй.\n\n• Таблет Google бүртгэлээс тань гарч магадгүй. Тэгвэл “Find My Device” түүнийг олж чадахгүй.\n\n• Хуучин програмд мэдэгдэж байгаа аюулгүй байдлын цоорхой бий. Энэ таблетыг бичлэг үзэх, жор хайхад ашигла, банкны үйлчилгээнд бүү ашигла.\n\n• Зураг, файл, бусад апп тань хэвээр үлдэнэ. Дараа нь энэ дэлгэцийн доод хэсгээс бүгдийг буцааж болно.</string>
+
+    <string name="optional">Нэмэлт</string>
+    <string name="sites_title">Илүү олон сайт нээх</string>
+    <string name="sites_text">Олон сайтын гэрчилгээг (Let’s Encrypt-ийн ISRG Root X1) Android 6 таньдаггүй тул анхааруулга гаргадаг. Энэ товч түүнийг нэмнэ. Android эхлээд дэлгэцийн түгжээ тавиулна, дараа нь түгжээгээ авч болно.</string>
+    <string name="sites_do">Нэмэх</string>
+    <string name="browser_title">Шинэ хөтөч</string>
+    <string name="browser_text">Samsung Internet %1$s хуучирсан байна. Galaxy Store-д энэ таблетад таарах 17-р хувилбар байх ёстой.</string>
+    <string name="browser_do">Нээх</string>
+    <string name="home_title">Гал тогооны нүүр дэлгэц</string>
+    <string name="home_text">Цаг, нэг хайлтын талбар, YouTube болон интернэтийн том товчтой. Эндээс YouTube хайх нь YouTube дотроос хайснаас хурдан.</string>
+    <string name="home_do">Ашиглах</string>
+    <string name="home_stop">Болих</string>
+    <string name="home_hint">“%1$s” гэснийг сонгоно уу.</string>
+    <string name="undo_title">Буцаах</string>
+    <string name="undo_text">Play Store-г эргүүлж асаана. Тэгвэл хамгийн шинэ Google Play services өөрөө сууж, таблет дахин удаашрана.</string>
+    <string name="undo_do">Буцаах</string>
+    <string name="about">Хувилбар %1$s · github.com/ganbaaelmer/samsung-galaxy-tab-e-fix</string>
+
+    <string name="home_name">Гал тогооны туслах таб</string>
+    <string name="search_hint">Жор, бичлэг, сайт хайх</string>
+    <string name="voice_search">Дуугаар хайх</string>
+    <string name="speech_language" translatable="false">en-US</string>
+    <string name="speech_prompt">Англиар хэлээрэй</string>
+    <string name="clear">Арилгах</string>
+    <string name="youtube_search">YouTube-ээс хайх</string>
+    <string name="browser">Интернэт</string>
+    <string name="google_search">Google-ээс хайх</string>
+    <string name="offline">Интернэт алга. Энд дарж Wi-Fi-гаа холбоно уу</string>
+    <string name="slow">Энэ таблет илүү хурдан болж чадна. Энд дарна уу</string>
+    <string name="all_apps">Бүх апп</string>
+    <string name="date_format">%1$s гараг, %2$d-р сарын %3$d</string>
+    <string-array name="weekdays">
+        <item>Ням</item>
+        <item>Даваа</item>
+        <item>Мягмар</item>
+        <item>Лхагва</item>
+        <item>Пүрэв</item>
+        <item>Баасан</item>
+        <item>Бямба</item>
+    </string-array>
+</resources>

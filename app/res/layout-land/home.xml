@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sideways: the clock is on the left and the controls on the right, above the keyboard. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:baselineAligned="false"
+    android:focusableInTouchMode="true"
+    android:orientation="horizontal"
+    android:paddingLeft="36dp"
+    android:paddingRight="44dp"
+    android:paddingTop="46dp">
+
+    <include
+        layout="@layout/clock"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="36dp"
+        android:layout_weight="4" />
+
+    <include
+        layout="@layout/search"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="5" />
+</LinearLayout>

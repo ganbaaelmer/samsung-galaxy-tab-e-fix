@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A flat card with a thicker lower edge instead of a shadow, which costs the tablet nothing to draw. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="rectangle"><solid android:color="@color/wood_edge" /><corners android:radius="34dp" /></shape></item>
+    <item android:bottom="4dp"><shape android:shape="rectangle"><solid android:color="@color/card" /><corners android:radius="34dp" /></shape></item>
+</layer-list>

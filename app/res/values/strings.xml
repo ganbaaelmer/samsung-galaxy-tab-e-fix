@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English, and the texts for every language that has no folder of its own. -->
+<resources>
+    <string name="app_name" translatable="false">Tab E Fix</string>
+    <string name="this_language">English</string>
+
+    <!-- The guided screen -->
+    <string name="title">Make this tablet fast again</string>
+    <string name="status_heavy">This tablet is slow because Google Play services %1$s is too heavy for Android 6. Five steps put a light version in its place. It takes about 10 minutes.</string>
+    <string name="status_old">Google Play services %1$s on this tablet is too old, so web pages open with a long delay. The steps below install a version that fits.</string>
+    <string name="status_middle">Not finished yet. Please do all five steps: web pages open slowly until the light version is installed.</string>
+    <string name="status_store">The Play Store is on. It would bring the heavy Google Play services back, so switch it off.</string>
+    <string name="status_restart">Almost done. The tablet only needs a restart.</string>
+    <string name="status_done">Done! This tablet runs the light Google Play services %1$s.</string>
+    <string name="status_date">The date on this tablet is wrong. Secure websites do not open until it is right.</string>
+    <string name="status_unsuitable">The steps below are only for tablets with Android 6 and a 32‑bit ARM processor. This one has Android %1$s (%2$s), so nothing is changed here. The home screen below works anyway.</string>
+
+    <string name="step_download">Download the light version (%1$d MB)</string>
+    <string name="step_remove">Remove the heavy version</string>
+    <string name="step_store">Switch off the Play Store</string>
+    <string name="step_install">Install the light version</string>
+    <string name="step_restart">Restart the tablet</string>
+
+    <string name="hint_download">Nothing on the tablet changes yet.</string>
+    <string name="hint_window">A window opens by itself. %1$s</string>
+    <string name="hint_restart">Hold the power button, then press “Restart”.</string>
+    <!-- These also float over the system's own windows. %1$s is the text on the system's button. -->
+    <string name="press">Press “%1$s”.</string>
+    <string name="press_disable">Press “%1$s” and confirm it.</string>
+    <string name="switch_on">Switch on “%1$s” and confirm it.</string>
+    <string name="press_install">Press “%1$s”. If you see “%2$s” instead, press that first.</string>
+
+    <string name="start">Start</string>
+    <string name="go_on">Continue</string>
+    <string name="again">Try again</string>
+    <string name="set_date">Set the date</string>
+    <string name="connect_wifi">Connect Wi-Fi</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="downloading">Downloading: %1$d of %2$d MB</string>
+    <string name="waiting_online">No internet. The download goes on by itself when it is back.</string>
+    <string name="unpacking">Unpacking: %1$d %%</string>
+    <string name="preparing">Preparing the installation…</string>
+    <string name="installing">Installing. This takes a few minutes. Please leave the tablet alone.</string>
+    <string name="wait">One moment…</string>
+
+    <string name="not_finished">This step is not finished yet. Press “Try again” and confirm it in the window that opens.</string>
+    <string name="error_space">There is not enough free space. Delete videos, photos or apps until 300 MB are free, then try again.</string>
+    <string name="error_download">The download stopped. Check the Wi-Fi and try again. What is already here is kept.</string>
+    <string name="error_damaged">The downloaded file was damaged and has been deleted. Please try again.</string>
+    <string name="error_install">Android did not install it (%1$s). Please try again.</string>
+    <string name="cannot_open">Could not open it</string>
+
+    <string name="before_title">Before you start</string>
+    <string name="before_text">• Google Play services is replaced by version 17.7.85 from 2019. The file comes from the Internet Archive, is checked, and carries Google’s own signature.\n\n• The Play Store is switched off, because it would bring the heavy version back. You can no longer install or update apps from it.\n\n• The tablet may be signed out of your Google account. “Find My Device” cannot find it then.\n\n• Old software has known security holes. Use this tablet for videos, recipes and searching, not for banking.\n\n• Your photos, files and other apps stay. You can undo everything later at the bottom of this screen.</string>
+
+    <string name="optional">Optional</string>
+    <string name="sites_title">Open more websites</string>
+    <string name="sites_text">Android 6 does not know the certificate of many websites (ISRG Root X1 from Let’s Encrypt), so it warns about them. This adds it. Android first wants a screen lock. You may remove the lock afterwards.</string>
+    <string name="sites_do">Add</string>
+    <string name="browser_title">Newer browser</string>
+    <string name="browser_text">Samsung Internet %1$s is old. Galaxy Store should have version 17 for this tablet.</string>
+    <string name="browser_do">Open</string>
+    <string name="home_title">Kitchen home screen</string>
+    <string name="home_text">A clock, one search field, and big buttons for YouTube and the internet. Searching YouTube from there is faster than inside YouTube.</string>
+    <string name="home_do">Use it</string>
+    <string name="home_stop">Stop</string>
+    <string name="home_hint">Choose “%1$s”.</string>
+    <string name="undo_title">Undo</string>
+    <string name="undo_text">Switches the Play Store on again. It then installs the newest Google Play services by itself, and the tablet becomes slow again.</string>
+    <string name="undo_do">Undo</string>
+    <string name="about">Version %1$s · github.com/ganbaaelmer/samsung-galaxy-tab-e-fix</string>
+
+    <!-- The kitchen home screen -->
+    <string name="home_name">Kitchen tablet</string>
+    <string name="search_hint">Search recipes, videos, sites</string>
+    <string name="voice_search">Search by voice</string>
+    <!-- Empty means the language that the Google app is set to. -->
+    <string name="speech_language" />
+    <string name="speech_prompt">Speak now</string>
+    <string name="clear">Clear</string>
+    <string name="youtube" translatable="false">YouTube</string>
+    <string name="youtube_search">Search YouTube</string>
+    <string name="browser">Internet</string>
+    <string name="google_search">Search Google</string>
+    <string name="offline">No internet. Press here to connect Wi-Fi</string>
+    <string name="slow">This tablet can be faster. Press here</string>
+    <string name="all_apps">All apps</string>
+    <!-- Only for languages in which Android 6 cannot write a date by itself. -->
+    <string name="date_format">%1$s %2$d/%3$d</string>
+    <string-array name="weekdays" />
+</resources>
