@@ -67,7 +67,7 @@ final class Tablet {
 
     Step next(boolean downloaded, boolean installing) {
         PackageInfo services = info(PLAY_SERVICES);
-        if (Build.VERSION.SDK_INT != 23 || !"armeabi-v7a".equals(Build.SUPPORTED_ABIS[0]) || services == null) {
+        if (!isSuitable() || services == null) {
             return Step.UNSUITABLE;
         }
         boolean heavy = services.versionCode >= FIRST_HEAVY_SERVICES;
@@ -88,6 +88,15 @@ final class Tablet {
         }
         long started = System.currentTimeMillis() - SystemClock.elapsedRealtime();
         return services.lastUpdateTime > started ? Step.RESTART : Step.DONE;
+    }
+
+    /** Whether the light version is made for this Android and this processor. */
+    static boolean isSuitable() {
+        return Build.VERSION.SDK_INT == 23 && "armeabi-v7a".equals(Build.SUPPORTED_ABIS[0]);
+    }
+
+    boolean isMissing(String app) {
+        return info(app) == null;
     }
 
     /** Worth a line on the home screen: this tablet is slow, or it will soon be slow again. */

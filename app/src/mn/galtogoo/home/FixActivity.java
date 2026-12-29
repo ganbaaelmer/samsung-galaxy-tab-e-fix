@@ -83,6 +83,8 @@ public final class FixActivity extends Activity {
     private long goalSince;
     private String goalStatus;
     private String goalHint;
+    /** Android is putting the factory version of an app back. */
+    private boolean replacing;
     /** The person has confirmed the step, and the tablet is still working on it. */
     private boolean confirmed;
     /** Why the steps have stopped, or null. */
@@ -210,6 +212,12 @@ public final class FixActivity extends Activity {
     private void tick() {
         handler.removeCallbacks(ticker);
         step = tablet.next(light.isDownloaded(), light.stage() == LightServices.Stage.INSTALLING);
+        replacing = Step.REMOVE_HEAVY.name().equals(opened) && tablet.isMissing(Tablet.PLAY_SERVICES)
+                || Step.RESET_STORE.name().equals(opened) && tablet.isMissing(Tablet.PLAY_STORE);
+        if (replacing) { // the app does not exist at all then, for 3 seconds on a real tablet
+            step = Step.valueOf(opened);
+            hideHint();
+        }
         ComponentName administrator = step == Step.RELEASE ? tablet.administrator() : null;
         String now = step + (administrator == null ? "" : " " + administrator.getClassName());
         if (!now.equals(goal)) {
@@ -301,9 +309,9 @@ public final class FixActivity extends Activity {
             return;
         }
         if (goal.equals(opened)) {
-            Boolean leaving = step == Step.RELEASE ? tablet.isLeaving(tablet.administrator()) : Boolean.FALSE;
-            confirmed = leaving != null && leaving;
-            if (!confirmed && now - inFrontSince > (leaving == null ? PATIENCE_LONG_MS : PATIENCE_MS)) {
+            Boolean working = step == Step.RELEASE ? tablet.isLeaving(tablet.administrator()) : (Boolean) replacing;
+            confirmed = working != null && working;
+            if (!confirmed && now - inFrontSince > (working == null ? PATIENCE_LONG_MS : PATIENCE_MS)) {
                 stop(getString(R.string.not_finished));
             }
             return;
@@ -482,7 +490,8 @@ public final class FixActivity extends Activity {
     private String statusText() {
         switch (step) {
             case UNSUITABLE:
-                return getString(R.string.status_unsuitable, Build.VERSION.RELEASE, Build.SUPPORTED_ABIS[0]);
+                return Tablet.isSuitable() ? getString(R.string.status_no_services)
+                        : getString(R.string.status_unsuitable, Build.VERSION.RELEASE, Build.SUPPORTED_ABIS[0]);
             case SET_DATE:
                 return getString(R.string.status_date);
             case RESTART:
@@ -494,7 +503,8 @@ public final class FixActivity extends Activity {
                         tablet.servicesVersion());
             default:
                 return tablet.servicesTooHeavy() ? getString(R.string.status_heavy, tablet.servicesVersion())
-                        : getString(tablet.servicesTooOld() ? R.string.status_middle : R.string.status_store);
+                        : getString(tablet.servicesTooOld() || tablet.isMissing(Tablet.PLAY_SERVICES)
+                                ? R.string.status_middle : R.string.status_store);
         }
     }
 
@@ -528,19 +538,20 @@ public final class FixActivity extends Activity {
             case DOWNLOAD:
                 return getString(R.string.hint_download);
             case RELEASE:
-                return getString(R.string.press, label(SETTINGS_APP, "remove_device_admin", "Deactivate"));
+                return getString(R.string.press, label(SETTINGS_APP, "Deactivate", "remove_device_admin"));
             case REMOVE_HEAVY:
             case RESET_STORE:
-                return getString(R.string.press, label(installer(), "ok", "OK"));
+                return getString(R.string.press, label(installer(), "OK", "ok"));
             case STOP_STORE:
-                return getString(R.string.press_disable, label(SETTINGS_APP, "disable_text", "Disable"));
+                return getString(R.string.press_disable,
+                        label(SETTINGS_APP, "Disable", "disable_text_app", "disable_text"));
             case ALLOW_SOURCES:
-                return getString(R.string.switch_on, label(SETTINGS_APP, "install_applications", "Unknown sources"));
+                return getString(R.string.switch_on, label(SETTINGS_APP, "Unknown sources", "install_applications"));
             case INSTALL_LIGHT:
-                return getString(R.string.press_install, label(installer(), "install", "Install"),
-                        label(installer(), "next", "Next"));
+                return getString(R.string.press_install, label(installer(), "Install", "install"),
+                        label(installer(), "Next", "next"));
             case RESTART:
-                return getString(R.string.hint_restart);
+                return getString(R.string.hint_restart, label("android", "Restart", "global_action_restart"));
             default:
                 return null;
         }
@@ -571,14 +582,19 @@ public final class FixActivity extends Activity {
         }
     }
 
-    /** The words on a button of the system, in the language the tablet uses. */
-    private String label(String app, String name, String otherwise) {
+    /**
+     * The words on a button of the system, in the language the tablet uses. The first of these names that exists counts,
+     * because Samsung has names of its own ("..._app") for the buttons on the page of an app.
+     */
+    private String label(String app, String otherwise, String... names) {
         try {
             Resources resources = getPackageManager().getResourcesForApplication(app);
-            for (String owner : new String[] {app, "com.android.packageinstaller"}) {
-                int id = resources.getIdentifier(name, "string", owner);
-                if (id != 0) {
-                    return resources.getString(id);
+            for (String name : names) {
+                for (String owner : new String[] {app, "com.android.packageinstaller"}) {
+                    int id = resources.getIdentifier(name, "string", owner);
+                    if (id != 0) {
+                        return resources.getString(id);
+                    }
                 }
             }
         } catch (PackageManager.NameNotFoundException | Resources.NotFoundException e) {
@@ -697,7 +713,7 @@ public final class FixActivity extends Activity {
 
     /** The list of home screens is written in the language of the tablet, not in the one chosen here. */
     private String homeName() {
-        return label(getPackageName(), "home_name", getString(R.string.home_name));
+        return label(getPackageName(), getString(R.string.home_name), "home_name");
     }
 
     private void stopOurHome() {
@@ -709,7 +725,7 @@ public final class FixActivity extends Activity {
     private void undo() {
         if (open(appInfo(Tablet.PLAY_STORE))) {
             openedAt = SystemClock.uptimeMillis();
-            showHint(getString(R.string.press, label(SETTINGS_APP, "enable_text", "Enable")), true);
+            showHint(getString(R.string.press, label(SETTINGS_APP, "Enable", "enable_text_app", "enable_text")), true);
         }
     }
 

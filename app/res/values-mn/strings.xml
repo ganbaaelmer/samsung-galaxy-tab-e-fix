@@ -11,6 +11,7 @@
     <string name="status_done">Боллоо! Энэ таблет хөнгөн Google Play services %1$s-ийг ашиглаж байна.</string>
     <string name="status_date">Таблетын огноо буруу байна. Огноо зөв болтол хамгаалалттай сайтууд нээгдэхгүй.</string>
     <string name="status_unsuitable">Доорх алхмууд зөвхөн Android 6, 32 битийн ARM процессортой таблетад зориулагдсан. Энэ төхөөрөмж Android %1$s (%2$s) тул юу ч өөрчлөхгүй. Доорх нүүр дэлгэцийг ашиглаж болно.</string>
+    <string name="status_no_services">Энэ таблет дээр Google Play services байхгүй тул өөрчлөх зүйл алга. Доорх нүүр дэлгэцийг ашиглаж болно.</string>
 
     <string name="step_download">Хөнгөн хувилбарыг татах (%1$d МБ)</string>
     <string name="step_remove">Хүнд хувилбарыг арилгах</string>
@@ -20,7 +21,7 @@
 
     <string name="hint_download">Энэ алхамд таблетад юу ч өөрчлөгдөхгүй.</string>
     <string name="hint_window">Цонх өөрөө нээгдэнэ. %1$s</string>
-    <string name="hint_restart">Асаах товчийг удаан дараад “Restart” гэснийг дарна уу.</string>
+    <string name="hint_restart">Асаах товчийг удаан дарна уу. “%1$s” гэснийг дараад, дахин нэг “%1$s” гэснийг дарна.</string>
     <string name="press">“%1$s” гэснийг дарна уу.</string>
     <string name="press_disable">“%1$s” гэснийг дараад, дахин нэг баталгаажуулна уу.</string>
     <string name="switch_on">“%1$s” гэснийг асаагаад баталгаажуулна уу.</string>

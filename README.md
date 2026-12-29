@@ -24,7 +24,7 @@ It takes about 10 minutes. The tablet needs Wi-Fi and **Android 6** (look in **S
 
 1. **Allow the installation.** On the tablet, open **Settings → Lock screen and security**, switch on **Unknown sources** and press **OK**.
 2. **Download the app.** Open the browser on the tablet, type **[is.gd/tabefix](https://is.gd/tabefix)** in the address bar and confirm with **Download** or **OK**.
-3. **Install it.** Swipe down from the top of the screen, press **TabEFix.apk**, then **Install**, then **Open**.
+3. **Install it.** Swipe down from the top of the screen and press **TabEFix.apk**. If a list of files opens, press the file with the red lightning bolt there too. Then press **Install** and **Open**.
 4. **Press Start** and follow the red hints. They name the button to press in every window that opens. The last step is a restart.
 
 After the restart, leave the tablet alone for two minutes. Then it is ready, and you can switch **Unknown sources** off again.
@@ -44,7 +44,7 @@ newest version back by itself, and the slowness with it.
 
 | Tablet | Does it fit? |
 |---|---|
-| Galaxy Tab E 8.0 **SM-T375S** (SK Telecom), Android 6.0.1 | Yes, it was made for this one |
+| Galaxy Tab E 8.0 **SM-T375S** (SK Telecom), Android 6.0.1 | Yes, it was made for this one and tested on it |
 | Galaxy Tab E 8.0 **SM-T375L** (LG U+) and **SM-T378K** (KT), Android 6.0.1 | It should. Not tried yet |
 | Other tablets and phones with Android 6 and a 32-bit ARM processor | It should. Not tried yet |
 | Galaxy Tab E with Android 7, like most **SM-T377** and **SM-T560NU** | No |
@@ -82,7 +82,7 @@ Anything else? [Open an issue](https://github.com/ganbaaelmer/samsung-galaxy-tab
 
 - The app has no ads, needs no account and collects nothing. All its source code is in the folder [app](app).
 - The light Google Play services comes from the [Internet Archive](https://archive.org/details/opengapps20190706-nanopackage). The app checks the file, and Android itself refuses it if it does not carry Google’s own signature.
-- The repair was worked out and done by hand on a real SM-T375S in December 2026. The app does the same steps. It has been tested many times on an emulator with Android 6 and Google’s own apps, but **not yet on a real tablet**. Did it work on yours? Please [tell the next person](https://github.com/ganbaaelmer/samsung-galaxy-tab-e-fix/issues).
+- The app was tested on a real SM-T375S in December 2026. Downloading, removing and installing Google Play services and the restart took about 8 minutes there. Switching off the Play Store was done by hand on that tablet, and by the app many times on an emulator with Android 6 and Google’s own apps. Did it work on yours? Please [tell the next person](https://github.com/ganbaaelmer/samsung-galaxy-tab-e-fix/issues).
 
 How it works and how to build it: [app/README.md](app/README.md). Free under the [MIT License](LICENSE), without any warranty.
 Not made or supported by Samsung or Google.

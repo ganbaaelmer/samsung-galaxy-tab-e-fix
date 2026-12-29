@@ -14,6 +14,7 @@
     <string name="status_done">Done! This tablet runs the light Google Play services %1$s.</string>
     <string name="status_date">The date on this tablet is wrong. Secure websites do not open until it is right.</string>
     <string name="status_unsuitable">The steps below are only for tablets with Android 6 and a 32‑bit ARM processor. This one has Android %1$s (%2$s), so nothing is changed here. The home screen below works anyway.</string>
+    <string name="status_no_services">There are no Google Play services on this tablet, so there is nothing to change here. The home screen below works anyway.</string>
 
     <string name="step_download">Download the light version (%1$d MB)</string>
     <string name="step_remove">Remove the heavy version</string>
@@ -23,7 +24,7 @@
 
     <string name="hint_download">Nothing on the tablet changes yet.</string>
     <string name="hint_window">A window opens by itself. %1$s</string>
-    <string name="hint_restart">Hold the power button, then press “Restart”.</string>
+    <string name="hint_restart">Hold the power button. Press “%1$s”, then “%1$s” again.</string>
     <!-- These also float over the system's own windows. %1$s is the text on the system's button. -->
     <string name="press">Press “%1$s”.</string>
     <string name="press_disable">Press “%1$s” and confirm it.</string>

@@ -31,7 +31,8 @@ any moment, and it goes on in the right place.
 | 5 | switches Wi-Fi on again and asks for a restart | |
 
 Without root an app cannot press these buttons itself. So it shows the name of the right button above the window of the
-system. It reads that name from the system’s own texts, so it is right in every language of the tablet.
+system. It reads that name from the system’s own texts, so it is right in every language of the tablet. Samsung has texts of its own
+for some buttons, so the app looks for those first.
 
 The app only starts on Android 6 (API 23) with `armeabi-v7a` as the first processor type. It leaves versions of Google Play services from 12.45 up to
 19 alone. These limits are at the top of `Tablet.java`.
@@ -85,16 +86,31 @@ within 20 seconds, it goes back and does not try again for 12 hours.
 
 ## What has been tested
 
-On the real SM-T375S: the repair itself, step by step by hand, the certificate, the home screen of version 2.0, and all measurements on this page.
+On the real SM-T375S with Android 6.0.1 and Samsung Internet 17, on 30 December 2026: the complete way from typing the short address
+to the last restart, with version 3.0. The heavy version had already been removed by hand the day before, so a private build took
+17.7.85 for heavy. The app downloaded it, removed the installed one and installed it again:
 
-Version 3.0 of the app: on the x86 emulator with Android 6, set up to look like an ARM tablet, with Google’s own apps of 2016 in
-the system and Google Play services 20.15 as the heavy version. The complete way was tested there, from typing the short address in
-the old browser to the restart. It takes 8 presses once the app is open. The steps were tested in English, Korean and Mongolian,
-upright and lying. Also tested: every window cancelled once, the app closed while downloading and while installing, no internet, a
-connection that breaks, a wrong date, too little space, a damaged download, “Unknown sources” off, the certificate, the home
-screen, and undoing it.
+| | |
+|---|---|
+| Installing Tab E Fix | 25 s |
+| Downloading 41 MB and unpacking them | 1 min 45 s |
+| Play services back to the factory version | 4 s. For 3 s of these the tablet has no Play services at all |
+| Preparing the installation | 14 s |
+| Installing the light version, from pressing the button | 3 min |
+| Restart | 42 s |
 
-Not tested: the app on a real tablet, and all other models.
+This showed what the emulator had hidden, and version 3.1 corrects it: in those 3 seconds the app said that the tablet does not fit, the
+buttons on Samsung’s page of an app have names of their own, and “Restart” has to be pressed twice. The corrected hints, the home
+screen and its choice, and all measurements on this page are also from this tablet.
+
+On the x86 emulator with Android 6, set up to look like an ARM tablet, with Google’s own apps of 2016 in the system and Google Play
+services 20.15 as the heavy version: all steps with the real download, also those for the Play Store, which was off already on the real
+tablet. It takes 8 presses once the app is open. The steps were tested in English, Korean and Mongolian, upright and lying. Also
+tested: every window cancelled once, the app closed while downloading and while installing, Play services and the Play Store missing
+for longer than usual, no internet, a connection that breaks, a wrong date, too little space, a damaged download, “Unknown sources”
+off, the certificate, the home screen, and undoing it.
+
+Not tested: switching off the Play Store with the app on a real tablet (it was done by hand there), and all other models.
 
 ## Building it
 
