@@ -1,0 +1,7 @@
+.env
+
+# private signing key of the app
+*.p12
+
+# Google platform-tools (adb), see kitchen-home/README.md
+tools/

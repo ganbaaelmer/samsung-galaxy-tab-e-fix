@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="top">36dp</dimen>
+    <dimen name="bottom">28dp</dimen>
+    <dimen name="side">150dp</dimen>
+    <dimen name="clock">80sp</dimen>
+    <dimen name="search_gap">20dp</dimen>
+    <dimen name="tile_top">14dp</dimen>
+    <dimen name="tile_bottom">10dp</dimen>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Гал тогоо</string>
+    <string name="search_hint">Google-ээс хайх</string>
+    <string name="voice_search">Дуугаар хайх</string>
+    <string name="youtube">YouTube</string>
+    <string name="browser">Интернэт</string>
+    <string name="offline">Интернэт алга. Энд дарж Wi-Fi-гаа холбоно уу</string>
+    <string name="all_apps">Бүх апп</string>
+    <string name="cannot_open">Нээж чадсангүй</string>
+    <string name="date_format">%1$s гараг, %2$d-р сарын %3$d</string>
+    <string-array name="weekdays">
+        <item>Ням</item>
+        <item>Даваа</item>
+        <item>Мягмар</item>
+        <item>Лхагва</item>
+        <item>Пүрэв</item>
+        <item>Баасан</item>
+        <item>Бямба</item>
+    </string-array>
+</resources>
