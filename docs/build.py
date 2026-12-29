@@ -8,7 +8,7 @@ import markdown
 
 DOCS = Path(__file__).resolve().parent
 ROOT = DOCS.parent
-SITE = 'https://ganbaaelmer.github.io/samsung-galaxy-tab-e-fix/'
+SITE = 'https://ganbaaelmer.website/samsung-galaxy-tab-e-fix/'  # GitHub Pages; ganbaaelmer.github.io leads here too
 REPO = 'https://github.com/ganbaaelmer/samsung-galaxy-tab-e-fix'
 
 # language: README, folder on the website, name, title and description for search engines
