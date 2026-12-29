@@ -88,9 +88,9 @@ within 20 seconds, it goes back and does not try again for 12 hours.
 On the real SM-T375S: the repair itself, step by step by hand, the certificate, the home screen of version 2.0, and all measurements on this page.
 
 Version 3.0 of the app: on the x86 emulator with Android 6, set up to look like an ARM tablet, with Google’s own apps of 2016 in the system and
-Google Play services 20.15 as the heavy version. The complete way was tested in English, Korean and Mongolian, upright and lying. Also tested:
-every window cancelled once, the app closed while downloading and while installing, no internet, a connection that
-breaks, a wrong date, too little space, a damaged download, “Unknown sources” off, and undoing it.
+Google Play services 20.15 as the heavy version. The complete way, from typing the short address in the old browser to the restart, takes
+8 presses inside the app. The steps were tested in English, Korean and Mongolian, upright and lying. Also tested: every window cancelled once, the app closed while downloading and while installing, no internet, a connection that
+breaks, a wrong date, too little space, a damaged download, “Unknown sources” off, the certificate, the home screen, and undoing it.
 
 Not tested: the app on a real tablet, and all other models.
 
