@@ -120,6 +120,8 @@ tablet accepts the new app only after the old one has been removed.
 3. Open <https://purge.jsdelivr.net/gh/ganbaaelmer/samsung-galaxy-tab-e-fix@main/TabEFix.apk>. The short address leads to the copy on
    jsDelivr, which would otherwise stay old for up to 12 hours. GitHub’s own pages do not open on Android 6 without the extra certificate.
 4. After changing a README, run `python docs/build.py` (it needs `pip install markdown`). It makes the website from the three README files.
+   To tell Naver, Bing and other search engines about the change, open
+   `https://api.indexnow.org/indexnow?url=<address of the page>&key=649a145f5433751aaa90c4f7b6f3a71e&keyLocation=https://ganbaaelmer.website/samsung-galaxy-tab-e-fix/649a145f5433751aaa90c4f7b6f3a71e.txt`.
 
 ### Pictures and font
 
